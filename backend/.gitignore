@@ -1,0 +1,3 @@
+node_modules/
+epms.db
+.env
